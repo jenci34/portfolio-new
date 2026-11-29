@@ -1359,30 +1359,48 @@ section>.section-art{z-index:1;transform-style:preserve-3d;animation:spaceArtHov
 </style>
 
 
-<!-- violet-white-text-space-decoration-fix -->
-<style id="violet-white-text-space-decoration-fix">
-/* Keep the violet palette and make every readable text element clear */
-:root{--ink:#fff!important;--mute:#e4defb!important}
-body{color:#fff!important}
-body :is(h1,h2,h3,h4,h5,h6,p,span,b,strong,small,li,label,dt,dd,th,td,.eyebrow,.role,.name-sub,.name-main,.build-intro,.what-build,footer){color:#fff}
-section :is(p,span,b,strong,small,li,.rows li span,.cert-meta p,.contact p){color:#f2efff!important}
-section>.eyebrow{color:#e2d7ff!important}
+<!-- consistent-violet-space-design -->
+<style id="consistent-violet-space-design">
+/* Keep the existing home layout; make every content section feel like one violet space portfolio */
+:root{--ink:#fff!important;--mute:#e7e0ff!important;--cy:#c7b5ff!important}
+body{color:#fff!important;background:radial-gradient(ellipse at 12% 10%,rgba(116,83,255,.28),transparent 34%),radial-gradient(ellipse at 88% 48%,rgba(93,72,221,.2),transparent 34%),linear-gradient(145deg,#09051f,#171044 52%,#0c0829)!important}
+header.top{background:rgba(20,13,65,.82)!important;border:1px solid rgba(202,185,255,.22)!important;box-shadow:0 12px 35px rgba(3,1,25,.3)!important;backdrop-filter:blur(16px)}
 header.top nav a,header.top .logo{color:#fff!important}
-a:not(.btn):not(.cert-open){color:#d9ccff}
+header.top nav a:hover{color:#d7c5ff!important}
+/* Home page structure stays as it is; only refine its space atmosphere */
+.reference-hero{background:radial-gradient(ellipse at 50% 35%,rgba(132,105,255,.34),transparent 48%),linear-gradient(180deg,#171052 0%,#211b78 52%,#28217c 100%)!important}
+/* All sections share the same violet family instead of alternating white and purple */
+section:not(#home){position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(145deg,rgba(39,26,111,.97),rgba(17,11,67,.98) 58%,rgba(43,27,124,.96))!important;border:1px solid rgba(196,178,255,.2)!important;box-shadow:0 22px 48px rgba(3,1,28,.3),inset 0 1px 0 rgba(255,255,255,.07)!important}
+section:not(#home):nth-of-type(even){background:linear-gradient(145deg,rgba(48,31,130,.97),rgba(18,12,72,.98) 62%,rgba(35,24,105,.97))!important}
+section:not(#home):before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.34;background-image:radial-gradient(1.5px 1.5px at 8% 20%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 26% 72%,#d8ccff 50%,transparent 75%),radial-gradient(2px 2px at 77% 18%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 91% 62%,#cfc2ff 50%,transparent 75%);animation:spaceDustDrift 18s ease-in-out infinite alternate}
+section:not(#home):after{content:"";position:absolute;z-index:0;pointer-events:none;width:clamp(150px,22vw,260px);height:clamp(150px,22vw,260px);right:-6%;top:8%;border:1px solid rgba(190,166,255,.18);border-radius:50%;box-shadow:0 0 0 15px rgba(155,121,255,.035),0 0 0 36px rgba(155,121,255,.025),inset 0 0 40px rgba(161,132,255,.08);animation:spaceOrbit 28s linear infinite}
+section:not(#home)>*:not(.section-art){position:relative;z-index:2}
+/* Existing planets, cubes and stars become compact decorations, not large banners */
+section:not(#home)>.section-art{display:block!important;position:relative;height:92px!important;min-height:92px!important;width:100%;max-width:720px;margin:0 auto 1.25rem!important;border-radius:16px;overflow:hidden;opacity:.88;box-shadow:inset 0 0 34px rgba(131,125,255,.12),0 12px 28px rgba(4,4,32,.24)!important;animation:spaceArtFloat 8s ease-in-out infinite!important}
+section:not(#home)>.section-art:after{opacity:.62}
+section:not(#home) .section-art>*{transform:scale(.78)}
+/* Clear white text everywhere on violet surfaces */
+body :is(h1,h2,h3,h4,h5,h6,p,span,b,strong,small,li,label,dt,dd,th,td,.eyebrow,.role,.name-sub,.name-main,.build-intro,.what-build,footer){color:#fff}
+section:not(#home) :is(h2,h3,p,span,b,strong,small,li,.eyebrow){color:#fff!important}
+section:not(#home) .card,section:not(#home) .stat,section:not(#home) .cert-card,section:not(#home) .rows li{background:linear-gradient(145deg,rgba(75,57,160,.72),rgba(24,17,83,.96))!important;border-color:rgba(205,190,255,.2)!important;box-shadow:0 16px 34px rgba(3,2,28,.32),inset 0 1px 0 rgba(255,255,255,.08)!important}
+section:not(#home) .chips span{color:#f3edff!important;background:rgba(155,129,255,.18)!important;border-color:rgba(210,194,255,.25)!important}
+section:not(#home) .cert-meta p{color:#e3dcff!important}
+section:not(#home) a:not(.btn){color:#d9caff!important}
 .btn.fill{color:#170d45!important}
 .btn.line{color:#fff!important;border-color:#d5c5ff!important}
-/* Use space graphics as light decorations, not large banner panels */
-section>.section-art{display:none!important}
-section:before{opacity:.30!important}
-section:after{opacity:.55!important;pointer-events:none}
-/* Keep all section content above decorative stars and orbit rings */
-section>*{position:relative;z-index:2}
-section:before,section:after{z-index:0!important}
-/* The arrow beside Contact in the navigation should not appear */
-header.top nav a[href="#contact"]::after{content:none!important;display:none!important}
-@media(prefers-reduced-motion:reduce){
- section:before,section:after{animation:none!important}
-}
+/* The home intro blocks match the violet theme without changing their layout */
+.build-intro,.what-build{color:#fff!important;background:linear-gradient(145deg,rgba(36,24,105,.96),rgba(16,11,64,.98))!important}
+.build-intro :is(p,span),.what-build :is(p,span,b,h3){color:#fff!important}
+.what-build article{background:linear-gradient(145deg,rgba(77,58,163,.66),rgba(24,17,83,.96))!important;border:1px solid rgba(205,190,255,.2)!important;box-shadow:0 14px 30px rgba(3,2,28,.28)!important}
+footer{color:#fff!important;background:rgba(17,11,65,.88)!important}
+footer :is(p,span,a,small){color:#fff!important}
+/* Remove only the Contact nav arrow/decorative pseudo icon; keep the Contact link itself */
+header.top nav a[href="#contact"]::after,header.top nav a[href="#contact"] svg{display:none!important;content:none!important}
+@keyframes spaceDustDrift{from{background-position:0 0,0 0,0 0,0 0}to{background-position:24px -16px,-16px 20px,12px 24px,-18px -10px}}
+@keyframes spaceOrbit{to{transform:rotate(360deg)}}
+@keyframes spaceArtFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(max-width:600px){section:not(#home)>.section-art{height:76px!important;min-height:76px!important}}
+@media(prefers-reduced-motion:reduce){section:not(#home):before,section:not(#home):after,section:not(#home)>.section-art{animation:none!important}}
 </style>
 
 </head>
