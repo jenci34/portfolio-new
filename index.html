@@ -1358,6 +1358,33 @@ section>.section-art{z-index:1;transform-style:preserve-3d;animation:spaceArtHov
 @media(prefers-reduced-motion:reduce){section:before,section:after,.section-art{animation:none!important}}
 </style>
 
+
+<!-- violet-white-text-space-decoration-fix -->
+<style id="violet-white-text-space-decoration-fix">
+/* Keep the violet palette and make every readable text element clear */
+:root{--ink:#fff!important;--mute:#e4defb!important}
+body{color:#fff!important}
+body :is(h1,h2,h3,h4,h5,h6,p,span,b,strong,small,li,label,dt,dd,th,td,.eyebrow,.role,.name-sub,.name-main,.build-intro,.what-build,footer){color:#fff}
+section :is(p,span,b,strong,small,li,.rows li span,.cert-meta p,.contact p){color:#f2efff!important}
+section>.eyebrow{color:#e2d7ff!important}
+header.top nav a,header.top .logo{color:#fff!important}
+a:not(.btn):not(.cert-open){color:#d9ccff}
+.btn.fill{color:#170d45!important}
+.btn.line{color:#fff!important;border-color:#d5c5ff!important}
+/* Use space graphics as light decorations, not large banner panels */
+section>.section-art{display:none!important}
+section:before{opacity:.30!important}
+section:after{opacity:.55!important;pointer-events:none}
+/* Keep all section content above decorative stars and orbit rings */
+section>*{position:relative;z-index:2}
+section:before,section:after{z-index:0!important}
+/* The arrow beside Contact in the navigation should not appear */
+header.top nav a[href="#contact"]::after{content:none!important;display:none!important}
+@media(prefers-reduced-motion:reduce){
+ section:before,section:after{animation:none!important}
+}
+</style>
+
 </head>
 <body>
 <div class="wrap">
@@ -1630,25 +1657,7 @@ document.querySelectorAll('.cert-thumb').forEach(img=>{img.addEventListener('cli
 button[aria-label*="back to top" i],button[aria-label*="scroll to top" i],
 a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] {display:none!important}
 </style>
-<script id="remove-contact-adjacent-arrow-js">
-(function(){
- function clean(){
-  document.querySelectorAll('button,a,[role="button"]').forEach(function(el){
-   if(el.closest('.cert-modal') || el.closest('#contact .btn')) return;
-   var label=[el.getAttribute('aria-label'),el.getAttribute('title'),el.innerText,el.textContent].filter(Boolean).join(' ').trim();
-   var r=el.getBoundingClientRect(),cs=getComputedStyle(el);
-   var fixed=(cs.position==='fixed'||cs.position==='sticky');
-   var arrowOnly=/^[\s↑⬆⇧⌃▲⌅⮝➜➤→↗⟶]+$/.test(label);
-   var bottomRight=fixed&&r.width<110&&r.height<110&&r.right>innerWidth-150&&r.bottom>innerHeight-180;
-   var svgOnly=fixed&&r.width<100&&r.height<100&&!label&&!!el.querySelector('svg');
-   if(arrowOnly||bottomRight||svgOnly) el.remove();
-  });
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',clean);else clean();
- window.addEventListener('load',clean);
- if(window.MutationObserver&&document.body)new MutationObserver(clean).observe(document.body,{childList:true,subtree:true});
-})();
-</script>
+
 
 </body>
 </html>
