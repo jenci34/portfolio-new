@@ -816,6 +816,30 @@ footer{color:#c6cce6}
 }
 </style>
 
+<style id="readable-dark-text-fix">
+:root{--bg:#f4f6fc;--card:#ffffff;--card2:#edf1fb;--cy:#176b83;--ink:#17233b;--mute:#46536b;--line:rgba(28,43,72,.16)}
+body{color:#17233b!important;background:radial-gradient(ellipse at 12% 8%,rgba(166,184,255,.28),transparent 36%),radial-gradient(ellipse at 88% 35%,rgba(134,222,218,.22),transparent 34%),#f4f6fc!important}
+header.top{background:rgba(255,255,255,.9)!important;border-color:#d9e0ef!important;box-shadow:0 10px 30px rgba(31,48,82,.09)!important}
+.logo,header.top nav a{color:#17233b!important}
+header.top nav a:hover{color:#087e86!important;background:#e5f6f4!important}
+.reference-hero{background:linear-gradient(125deg,#e4e9ff 0%,#d9f0f2 52%,#f1e6f3 100%)!important;border-color:#d4dced!important;box-shadow:0 22px 55px rgba(36,54,91,.13)!important}
+.name-title .name-main{background:none!important;-webkit-text-fill-color:#17233b!important;color:#17233b!important;text-shadow:none!important}
+.name-title .name-sub,.hero .role,.hero .role b{color:#34445f!important;text-shadow:none!important}
+section,section:nth-of-type(even){background:linear-gradient(145deg,#fff,#f0f3fb)!important;border:1px solid #dce3f0!important;box-shadow:0 14px 34px rgba(36,54,91,.08)!important}
+section>h2{background:none!important;-webkit-text-fill-color:#17233b!important;color:#17233b!important}
+section>.eyebrow{color:#087e86!important}
+.card,.stat,.cert-card,.cert-card:nth-child(4n+1),.cert-card:nth-child(4n+2),.cert-card:nth-child(4n+3),.cert-card:nth-child(4n){background:linear-gradient(145deg,#fff,#edf2fa)!important;border:1px solid #d9e2ef!important;box-shadow:0 9px 24px rgba(36,54,91,.08)!important}
+.card h3,.skgrid .card h3{color:#174b61!important}
+.card p,.about p,.contact p,ul.rows span,.cert-meta p{color:#35445d!important}
+.stat b{background:none!important;-webkit-text-fill-color:#087e86!important;color:#087e86!important}
+.chips span{color:#24334d!important;background:#e4f2f3!important;border:1px solid #c5e1e2!important;box-shadow:none!important}
+ul.rows li{border-left-color:#16828a!important}
+footer{color:#46536b!important}
+.btn.fill{color:#fff!important;background:linear-gradient(110deg,#176b83,#247f91)!important}
+.btn.line{color:#176b83!important;border-color:#176b83!important;background:rgba(255,255,255,.65)!important}
+a{color:#176b83}
+@media(prefers-reduced-motion:reduce){.name-title .name-main{animation:none!important}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1067,26 +1091,3 @@ document.querySelectorAll('.cert-thumb').forEach(img=>{img.addEventListener('cli
 
 </body>
 </html>
-
-
-/* Gentle 3D rotation on the homepage title */
-#home.reference-hero .name-title{
-  transform-origin:50% 55%;
-  transform-style:preserve-3d;
-  animation:homeTitleTilt 9s ease-in-out infinite;
-  will-change:transform;
-}
-@keyframes homeTitleTilt{
-  0%,100%{transform:perspective(1100px) translateZ(58px) rotateX(0deg) rotateY(-2.5deg)}
-  50%{transform:perspective(1100px) translateZ(58px) rotateX(2deg) rotateY(2.5deg)}
-}
-@media(max-width:600px){
-  #home.reference-hero .name-title{animation:homeTitleTiltMobile 10s ease-in-out infinite}
-}
-@keyframes homeTitleTiltMobile{
-  0%,100%{transform:perspective(900px) translateZ(28px) rotateY(-1.5deg)}
-  50%{transform:perspective(900px) translateZ(28px) rotateY(1.5deg)}
-}
-@media(prefers-reduced-motion:reduce){
-  #home.reference-hero .name-title{animation:none!important}
-}
