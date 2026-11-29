@@ -1274,6 +1274,64 @@ section:not(#home) > h2 {animation:sectionDepthFloat 6s ease-in-out infinite;}
   section:not(#home) * {transition:none !important;}
 }
 </style>
+
+<style id="final-3d-polish-and-arrow-removal">
+/* Consistent premium 3D finish across every portfolio section */
+section:not(#home) {
+  transform-style:preserve-3d !important;
+  perspective:1400px !important;
+  border:1px solid rgba(129,153,185,.42) !important;
+  box-shadow:0 18px 42px rgba(34,52,82,.12), inset 0 1px 0 rgba(255,255,255,.9) !important;
+  transition:box-shadow .4s ease, transform .4s ease !important;
+}
+section:not(#home)::before {
+  border-radius:24px !important;
+  box-shadow:0 22px 38px rgba(34,52,82,.13) !important;
+}
+section:not(#home) > h2 { transform:translateZ(32px) !important; }
+section:not(#home) .card,
+section:not(#home) .stat,
+section:not(#home) .cert-card,
+section:not(#home) .rows li,
+#about .aph,
+#about .info,
+.what-build article {
+  transform-style:preserve-3d !important;
+  transition:transform .4s cubic-bezier(.2,.75,.25,1),box-shadow .4s ease !important;
+  box-shadow:0 14px 28px rgba(35,54,83,.12),0 4px 9px rgba(35,54,83,.06),inset 0 1px 0 #fff !important;
+}
+section:not(#home) .card:hover,
+section:not(#home) .stat:hover,
+section:not(#home) .cert-card:hover,
+section:not(#home) .rows li:hover,
+#about .aph:hover,
+#about .info:hover,
+.what-build article:hover {
+  transform:perspective(1000px) translateY(-9px) rotateX(4deg) rotateY(-2deg) translateZ(16px) !important;
+  box-shadow:0 26px 44px rgba(35,54,83,.18),0 8px 16px rgba(35,54,83,.09) !important;
+}
+section:not(#home) .chips span {
+  display:inline-block;
+  transition:transform .3s ease,box-shadow .3s ease !important;
+}
+section:not(#home) .chips span:hover {
+  transform:translateY(-4px) translateZ(18px) rotateX(7deg) !important;
+  box-shadow:0 10px 18px rgba(35,54,83,.12) !important;
+}
+#experience .two > div,
+#achievements .two > div { transform-style:preserve-3d; }
+#contact .btn { transition:transform .3s ease,box-shadow .3s ease !important; }
+#contact .btn:hover { transform:translateY(-5px) rotateX(7deg) !important; box-shadow:0 12px 22px rgba(24,65,94,.18) !important; }
+/* Hide only floating back-to-top / arrow controls; preserve Contact links and certificate close control */
+.back-to-top,.back-to-top-button,.scroll-to-top,.scroll-top,.to-top,.top-button,
+.floating-arrow,.floating-up,.backTop,.go-to-top,
+button[aria-label*="back to top" i],button[aria-label*="scroll to top" i],
+a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] { display:none !important; }
+@media(prefers-reduced-motion:reduce) {
+ section:not(#home),section:not(#home) *,#contact .btn {transition:none !important;animation:none !important;}
+}
+</style>
+
 </head>
 <body>
 <div class="wrap">
