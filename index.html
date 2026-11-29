@@ -971,6 +971,54 @@ header.top .logo, header.top nav a { color:#111827 !important; }
   header.top nav{width:100%;gap:1rem}
 }
 </style>
+<style id="home-about-contrast">
+/* Stronger contrast for Home and About sections */
+#home.reference-hero {
+  background:linear-gradient(125deg,#d7e2f1 0%,#c8d8ec 52%,#d4e5ef 100%) !important;
+  border:1px solid #aebfd4 !important;
+  box-shadow:0 20px 48px rgba(30,48,75,.16) !important;
+}
+#home.reference-hero .hero-copy,
+#home.reference-hero .hero-copy h1,
+#home.reference-hero .hero-copy .name-main,
+#home.reference-hero .hero-copy .name-sub,
+#home.reference-hero .hero-copy .role,
+#home.reference-hero .hero-copy p {
+  color:#101827 !important;
+  -webkit-text-fill-color:#101827 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+#home.reference-hero .hero-copy .name-sub {font-weight:700 !important;}
+#home.reference-hero .hero-copy .role {color:#202d40 !important;font-weight:600 !important;}
+.build-intro p,.build-intro span,.what-build .eyebrow,
+.what-build article b,.what-build article h3,.what-build article p {
+  color:#172033 !important;
+  opacity:1 !important;
+  -webkit-text-fill-color:#172033 !important;
+}
+#about {
+  background:linear-gradient(145deg,#f1f4f8 0%,#e5ebf3 100%) !important;
+  border:1px solid #d1dbe7;
+  border-radius:22px;
+  padding:3.5rem clamp(1.2rem,4vw,3rem) !important;
+  color:#172033 !important;
+}
+#about .eyebrow,#about h2,#about h3,#about p,
+#about .info div,#about .info b,#about .stat span {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+#about .info {border-color:#b9c5d3 !important;background:#f9fbfd !important;}
+#about .info div {border-color:#cbd5e1 !important;}
+#about .stat {background:#d5e0ed !important;border:1px solid #b8c7d8;}
+#about .stat b {color:#155e75 !important;}
+#about .aph img {border:5px solid #c4d2e2;box-shadow:0 16px 35px rgba(24,39,62,.16);}
+#about .section-art.art-about {display:none !important;}
+#about .btn.fill {background:#155e75 !important;color:#fff !important;}
+</style>
 </head>
 <body>
 <div class="wrap">
