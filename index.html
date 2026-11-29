@@ -1661,5 +1661,50 @@ header.top nav a[href="#contact"]::after,header.top nav a[href="#contact"] svg{d
 @media(prefers-reduced-motion:reduce){section:not(#home)::before,section:not(#home)::after{animation:none!important}}
 </style>
 
+<style id="rich-space-decor">
+/* Decorative space artwork only. All text, content and page colours remain untouched. */
+.space-decor-layer{position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;overflow:hidden!important;border-radius:inherit}
+.space-decor-layer .sd-star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 5px 2px rgba(164,139,235,.65),0 0 12px rgba(164,139,235,.35)}
+.space-decor-layer .sd-star.tiny{width:2px;height:2px;opacity:.72}
+.space-decor-layer .sd-planet{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0%,#e9ddff 13%,#bba6e9 43%,#8b78c4 76%,#66558f 100%);box-shadow:inset -9px -8px 15px rgba(48,35,86,.23),0 0 18px rgba(165,139,224,.22)}
+.space-decor-layer .sd-planet.blue{background:radial-gradient(circle at 28% 24%,#fff 0%,#e1efff 15%,#a9c6e8 48%,#718dbb 80%,#526a94 100%);box-shadow:inset -8px -7px 14px rgba(39,58,91,.22),0 0 18px rgba(129,165,210,.22)}
+.space-decor-layer .sd-planet.gold{background:radial-gradient(circle at 28% 25%,#fffdf0 0%,#f8e8c6 20%,#dfbf91 58%,#ad8a69 100%);box-shadow:inset -7px -7px 13px rgba(95,67,42,.2),0 0 16px rgba(218,185,137,.2)}
+.space-decor-layer .sd-orbit{position:absolute;border:1px solid rgba(151,126,205,.42);border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 8px rgba(157,132,220,.14)}
+.space-decor-layer .sd-satellite{position:absolute;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#d7c5f4 55%,#8c78b8);box-shadow:0 0 9px rgba(164,139,235,.55)}
+.space-decor-layer .sd-nebula{position:absolute;width:150px;height:90px;border-radius:50%;background:radial-gradient(ellipse,rgba(172,148,222,.12),rgba(164,190,220,.07) 40%,transparent 72%);filter:blur(5px)}
+@media(prefers-reduced-motion:no-preference){.space-decor-layer .sd-planet{animation:sdFloat 9s ease-in-out infinite}.space-decor-layer .sd-satellite{animation:sdPulse 4s ease-in-out infinite alternate}}
+@keyframes sdFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes sdPulse{from{scale:.85;opacity:.65}to{scale:1.18;opacity:1}}
+</style>
+<script id="rich-space-decor-script">
+(function(){
+ if(document.querySelector('.space-decor-layer'))return;
+ var targets=[document.querySelector('#home'),...document.querySelectorAll('section')].filter(Boolean);
+ var layouts=[
+  [[8,18,28,'planet'],[83,20,18,'blue'],[72,76,10,'gold']],
+  [[88,16,48,'planet'],[13,78,20,'blue'],[66,52,8,'gold']],
+  [[8,22,25,'blue'],[87,74,38,'planet'],[52,12,9,'gold']],
+  [[84,18,32,'gold'],[12,72,16,'planet'],[59,84,9,'blue']],
+  [[9,19,42,'planet'],[88,78,22,'blue'],[65,14,8,'gold']],
+  [[86,18,28,'blue'],[15,80,36,'planet'],[58,54,9,'gold']],
+  [[10,18,22,'gold'],[88,72,44,'planet'],[52,12,8,'blue']],
+  [[82,18,35,'planet'],[12,78,24,'blue'],[58,84,9,'gold']]
+ ];
+ targets.forEach(function(target,index){
+  var layer=document.createElement('div');layer.className='space-decor-layer';layer.setAttribute('aria-hidden','true');
+  var layout=layouts[index%layouts.length];
+  layout.forEach(function(p,i){
+   var planet=document.createElement('span');planet.className='sd-planet '+p[3];
+   planet.style.cssText='left:'+p[0]+'%;top:'+p[1]+'%;width:'+p[2]+'px;height:'+p[2]+'px;animation-delay:'+(i*.8)+'s';
+   layer.appendChild(planet);
+   if(i!==2){var orbit=document.createElement('span');orbit.className='sd-orbit';orbit.style.cssText='left:'+(p[0]-p[2]*.55)+'%;top:'+(p[1]+p[2]*.1)+'%;width:'+(p[2]*2.1)+'px;height:'+(p[2]*.78)+'px';layer.appendChild(orbit);
+    var sat=document.createElement('span');sat.className='sd-satellite';sat.style.cssText='left:'+(p[0]+p[2]*1.2)+'%;top:'+(p[1]+p[2]*.15)+'%';layer.appendChild(sat);}
+  });
+  for(var i=0;i<30;i++){var star=document.createElement('i');star.className='sd-star'+(i%3===0?' tiny':'');star.style.cssText='left:'+((i*37+index*19)%97)+'%;top:'+((i*53+index*31)%94)+'%;opacity:'+(.45+((i*7)%5)*.1);layer.appendChild(star);}
+  var cloud=document.createElement('span');cloud.className='sd-nebula';cloud.style.cssText='left:'+(index%2?4:65)+'%;top:'+(index%2?65:8)+'%';layer.appendChild(cloud);
+  target.style.position='relative';target.style.isolation='isolate';target.insertBefore(layer,target.firstChild);
+ });
+})();
+</script>
 </body>
 </html>
