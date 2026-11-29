@@ -853,6 +853,36 @@ a{color:#176b83}
 .contact .btn.line{color:#176b83!important;border-color:#176b83!important}
 #home.reference-hero .name-title .name-main{background:none!important;-webkit-text-fill-color:#17233b!important;color:#17233b!important}
 </style>
+
+<style id="readable-text-fix">
+/* High-contrast typography: keep every navigation item and section readable */
+html, body { color:#f8f9ff !important; }
+body, body p, body li, body span, body label { color:#f0efff; }
+header.top nav a, header.top .logo, .hero-copy, .hero-copy p, .hero .role,
+section h2, section h3, section p, section li, section .info div,
+section .info b, section .stat span, section .sk, section .chips span,
+section .rows b, section .rows span, .contact p, footer {
+  color:#f7f7ff !important;
+  opacity:1 !important;
+  text-shadow:0 1px 2px rgba(0,0,0,.22);
+}
+header.top nav a { font-weight:700 !important; }
+header.top nav a:hover, a:hover { color:#72e5ff !important; }
+.hero-copy .name-main, .hero-copy h1, .hero-copy h1 span,
+section h2, section h3 { color:#ffffff !important; }
+.eyebrow, section > .eyebrow { color:#b9f2ff !important; opacity:1 !important; }
+.card, .stat, .cert-card, .info { color:#fff !important; }
+.card p, .about p, .cert-meta p, .rows li span, .contact p {
+  color:#e6e5ff !important; opacity:1 !important;
+}
+.chips span { color:#ffffff !important; }
+.btn.line, .cert-open { color:#8beaff !important; }
+.btn.fill { color:#07152d !important; }
+@media (max-width:800px) {
+  header.top nav a { color:#ffffff !important; }
+}
+</style>
+
 </head>
 <body>
 <div class="wrap">
