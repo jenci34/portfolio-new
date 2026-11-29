@@ -1189,6 +1189,91 @@ footer {color:#334155 !important;border-color:#cbd5e1 !important;}
   #experience .two>div {padding:1rem;}
 }
 </style>
+<style id="all-sections-3d">
+/* Extend the Home page's 3D feel consistently to every section */
+section:not(#home) {
+  perspective:1200px !important;
+  transform-style:preserve-3d !important;
+  position:relative !important;
+  isolation:isolate !important;
+  overflow:visible !important;
+}
+section:not(#home)::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:12px 10px -10px 10px;
+  border-radius:24px;
+  background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(190,211,232,.42));
+  border:1px solid rgba(145,169,196,.35);
+  box-shadow:0 18px 34px rgba(31,55,84,.10);
+  transform:translateZ(-22px);
+  pointer-events:none;
+}
+section:not(#home) > h2 {
+  transform:translateZ(28px);
+  text-shadow:0 2px 0 rgba(255,255,255,.85),0 8px 18px rgba(35,57,83,.10) !important;
+}
+section:not(#home) .card,
+section:not(#home) .stat,
+section:not(#home) .cert-card,
+section:not(#home) .rows li,
+#about .aph,
+#about .info,
+#about .stat,
+.what-build article {
+  transform-style:preserve-3d !important;
+  backface-visibility:hidden;
+  transition:transform .45s cubic-bezier(.2,.75,.25,1),box-shadow .45s ease,border-color .35s ease !important;
+  box-shadow:0 12px 24px rgba(29,49,75,.09),0 3px 7px rgba(29,49,75,.05),inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+section:not(#home) .card:hover,
+section:not(#home) .stat:hover,
+section:not(#home) .cert-card:hover,
+section:not(#home) .rows li:hover,
+#about .aph:hover,
+#about .info:hover,
+#about .stat:hover,
+.what-build article:hover {
+  transform:perspective(900px) translateY(-9px) rotateX(5deg) rotateY(-3deg) translateZ(12px) !important;
+  box-shadow:0 26px 42px rgba(29,49,75,.16),0 8px 16px rgba(29,49,75,.08) !important;
+  border-color:#91b7d1 !important;
+}
+#about .aph {transform:perspective(900px) rotateY(5deg) rotateX(2deg) translateZ(18px) !important;}
+#about .aph img {box-shadow:0 20px 38px rgba(25,48,77,.18) !important;}
+#about .aph:hover {transform:perspective(900px) rotateY(0deg) rotateX(0deg) translateY(-8px) translateZ(30px) !important;}
+section:not(#home) .chips span {
+  display:inline-block;
+  transform:translateZ(12px);
+  box-shadow:0 4px 0 rgba(31,66,94,.08),0 7px 12px rgba(31,66,94,.06);
+  transition:transform .3s ease,box-shadow .3s ease !important;
+}
+section:not(#home) .chips span:hover {
+  transform:translateY(-4px) translateZ(22px) rotateX(8deg) !important;
+  box-shadow:0 8px 0 rgba(31,66,94,.06),0 14px 20px rgba(31,66,94,.12) !important;
+}
+section:not(#home) .cert-thumb {transform:translateZ(8px);transition:transform .45s ease,filter .45s ease;}
+section:not(#home) .cert-card:hover .cert-thumb {transform:translateZ(24px) scale(1.025);}
+section:not(#home) .btn {box-shadow:0 6px 0 rgba(15,66,91,.12),0 12px 22px rgba(25,48,77,.12);transition:transform .3s ease,box-shadow .3s ease;}
+section:not(#home) .btn:hover {transform:translateY(-4px) translateZ(16px);box-shadow:0 9px 0 rgba(15,66,91,.08),0 18px 28px rgba(25,48,77,.16);}
+#experience .two>div {transform-style:preserve-3d;transition:transform .4s ease,box-shadow .4s ease;}
+#experience .two>div:hover {transform:perspective(900px) rotateY(-2deg) translateY(-6px) translateZ(12px);box-shadow:0 22px 36px rgba(29,49,75,.13);}
+@keyframes sectionDepthFloat {
+  0%,100% {transform:translateY(0) translateZ(0);}
+  50% {transform:translateY(-5px) translateZ(5px);}
+}
+section:not(#home) > h2 {animation:sectionDepthFloat 6s ease-in-out infinite;}
+@media(hover:none) {
+  section:not(#home) .card:hover,section:not(#home) .stat:hover,
+  section:not(#home) .cert-card:hover,section:not(#home) .rows li:hover,
+  #about .aph:hover,#about .info:hover,#about .stat:hover,
+  .what-build article:hover {transform:none !important;}
+}
+@media(prefers-reduced-motion:reduce) {
+  section:not(#home) > h2 {animation:none !important;}
+  section:not(#home) * {transition:none !important;}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
