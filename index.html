@@ -910,3 +910,26 @@ document.querySelectorAll('.cert-thumb').forEach(img=>{img.addEventListener('cli
 
 </body>
 </html>
+
+
+/* Gentle 3D rotation on the homepage title */
+#home.reference-hero .name-title{
+  transform-origin:50% 55%;
+  transform-style:preserve-3d;
+  animation:homeTitleTilt 9s ease-in-out infinite;
+  will-change:transform;
+}
+@keyframes homeTitleTilt{
+  0%,100%{transform:perspective(1100px) translateZ(58px) rotateX(0deg) rotateY(-2.5deg)}
+  50%{transform:perspective(1100px) translateZ(58px) rotateX(2deg) rotateY(2.5deg)}
+}
+@media(max-width:600px){
+  #home.reference-hero .name-title{animation:homeTitleTiltMobile 10s ease-in-out infinite}
+}
+@keyframes homeTitleTiltMobile{
+  0%,100%{transform:perspective(900px) translateZ(28px) rotateY(-1.5deg)}
+  50%{transform:perspective(900px) translateZ(28px) rotateY(1.5deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  #home.reference-hero .name-title{animation:none!important}
+}
