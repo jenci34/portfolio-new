@@ -1019,6 +1019,107 @@ header.top .logo, header.top nav a { color:#111827 !important; }
 #about .section-art.art-about {display:none !important;}
 #about .btn.fill {background:#155e75 !important;color:#fff !important;}
 </style>
+<style id="site-wide-text-contrast">
+/* Site-wide readable typography: dark text on every light content surface */
+:root { --ink:#172033 !important; --mute:#344256 !important; }
+header.top .logo, header.top nav a {color:#111827 !important;}
+.build-intro, .what-build,
+#about, #skills, #projects, #experience, #contact,
+#achievements, #certifications {
+  color:#172033 !important;
+}
+.build-intro p,.build-intro span,
+.what-build .eyebrow,.what-build article b,
+.what-build article h3,.what-build article p {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+.what-build .eyebrow {color:#334155 !important;}
+.what-build article {
+  background:#f8fafc !important;
+  border:1px solid #cbd5e1 !important;
+  box-shadow:0 10px 28px rgba(15,23,42,.08) !important;
+}
+#about, #skills, #projects, #experience, #contact {
+  color:#172033 !important;
+}
+#about :is(.eyebrow,h2,h3,p,b,span,div),
+#skills :is(.eyebrow,h2,h3,p,b,span,div),
+#projects :is(.eyebrow,h2,h3,p,b,span,div),
+#experience :is(.eyebrow,h2,h3,p,b,span,div),
+#contact :is(.eyebrow,h2,h3,p,b,span,div) {
+  text-shadow:none !important;
+}
+#about :is(.eyebrow,h2,h3,p), #skills :is(.eyebrow,h2,h3,p),
+#projects :is(.eyebrow,h2,h3,p), #experience :is(.eyebrow,h2,h3,p),
+#contact :is(.eyebrow,h2,h3,p) {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+}
+#about .info div,#about .info b,#about .stat span,
+#skills .card,#skills .card h3,#skills .chips span,
+#projects .card,#projects .card h3,#projects .card p,#projects .card small,
+#experience .card,#experience .card h3,#experience .card p,
+#contact :is(a,span,b,div) {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+}
+#skills .card,#projects .card,#experience .card {
+  background:#f8fafc !important;
+  border:1px solid #d2dce8 !important;
+  box-shadow:0 12px 30px rgba(15,23,42,.08) !important;
+}
+#skills .skgrid .card h3 {color:#155e75 !important;-webkit-text-fill-color:#155e75 !important;}
+#skills .chips span {
+  background:#e2edf5 !important;
+  border:1px solid #b7cadb !important;
+  color:#17324b !important;
+  -webkit-text-fill-color:#17324b !important;
+  font-weight:600 !important;
+}
+#projects .card small {color:#155e75 !important;-webkit-text-fill-color:#155e75 !important;}
+#achievements .two h3,#achievements .rows li,
+#achievements .rows li b,#achievements .rows li span {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+#achievements .rows li {
+  background:#f8fafc !important;
+  border:1px solid #d2dce8 !important;
+  border-left:4px solid #0e7490 !important;
+  border-radius:10px;
+}
+#certifications > p,#certifications .cert-meta h3,
+#certifications .cert-meta p {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+#certifications .cert-card {
+  background:#f8fafc !important;
+  border:1px solid #cbd5e1 !important;
+  box-shadow:0 12px 28px rgba(15,23,42,.09) !important;
+}
+#certifications .cert-open {
+  color:#075985 !important;
+  -webkit-text-fill-color:#075985 !important;
+  font-weight:700 !important;
+}
+#about .section-art.art-about {display:none !important;}
+#about .aph {width:min(330px,80%);border-radius:18px;overflow:hidden;}
+#about .aph img {border-radius:18px !important;}
+#about .badge {display:none !important;}
+@media(max-width:700px) {
+  #skills .skgrid,#projects .proj {grid-template-columns:1fr;}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
