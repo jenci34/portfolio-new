@@ -883,6 +883,66 @@ section h2, section h3 { color:#ffffff !important; }
 }
 </style>
 
+
+<style id="achievement-certificate-layout-fix">
+/* Achievements and certificates: full-screen sections with readable text */
+#achievements, #certifications {
+  width:100vw !important;
+  max-width:none !important;
+  margin-left:calc(50% - 50vw) !important;
+  min-height:100vh !important;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(3rem,6vw,5.5rem) clamp(1.2rem,5vw,4rem) !important;
+}
+#achievements > *, #certifications > * {
+  width:100%;
+  max-width:1100px;
+  margin-left:auto;
+  margin-right:auto;
+}
+#achievements .two {width:100%;max-width:1100px;gap:clamp(1.5rem,4vw,3.5rem)}
+#achievements .two h3 {
+  color:#fff !important;
+  font-size:clamp(1.2rem,2.5vw,1.55rem) !important;
+  font-weight:700 !important;
+  margin:0 0 1.2rem !important;
+}
+#achievements .rows li, #achievements .rows li b,
+#achievements .rows li span {
+  color:#fff !important;
+  opacity:1 !important;
+  text-shadow:0 1px 2px rgba(0,0,0,.25);
+}
+#achievements .rows li {padding:1rem 1.15rem !important}
+#certifications > p {
+  color:#fff !important;
+  opacity:1 !important;
+  margin:0 auto 2rem !important;
+  line-height:1.8;
+  text-shadow:0 1px 2px rgba(0,0,0,.25);
+}
+#certifications .cert-meta h3 {
+  color:#fff !important;
+  opacity:1 !important;
+  line-height:1.45;
+}
+#certifications .cert-meta p {
+  color:#f0efff !important;
+  opacity:1 !important;
+}
+#certifications .cert-open {
+  color:#8beaff !important;
+  opacity:1 !important;
+}
+#achievements .section-art, #certifications .section-art {width:100%;max-width:980px}
+@media(max-width:700px) {
+  #achievements, #certifications {min-height:100vh;padding:3rem 1rem !important}
+  #achievements .two {grid-template-columns:1fr}
+}
+</style>
+
 </head>
 <body>
 <div class="wrap">
