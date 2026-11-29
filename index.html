@@ -943,6 +943,34 @@ section h2, section h3 { color:#ffffff !important; }
 }
 </style>
 
+<style id="home-black-text-no-buttons">
+/* Home page: clear black typography and no side CTA buttons */
+header.top .logo, header.top nav a { color:#111827 !important; }
+#home.reference-hero {
+  background:linear-gradient(135deg,#f8fbff 0%,#eef3ff 58%,#e9f6ff 100%) !important;
+  border:1px solid rgba(28,45,78,.08);
+  border-radius:26px;
+  padding:clamp(2rem,5vw,4.5rem);
+  box-shadow:0 22px 55px rgba(21,35,75,.12);
+}
+#home.reference-hero .hero-copy,
+#home.reference-hero .hero-copy h1,
+#home.reference-hero .hero-copy .name-main,
+#home.reference-hero .hero-copy .name-sub,
+#home.reference-hero .hero-copy .role {
+  color:#111827 !important;
+  -webkit-text-fill-color:#111827 !important;
+  text-shadow:none !important;
+}
+#home.reference-hero .hero-copy .name-sub { opacity:1 !important; }
+#home.reference-hero .hero-copy .role { color:#263449 !important; }
+#home.reference-hero .hero-copy .btn { display:none !important; }
+@media(max-width:800px){
+  #home.reference-hero{padding:2rem 1.25rem;border-radius:18px}
+  header.top{align-items:flex-start;flex-direction:column}
+  header.top nav{width:100%;gap:1rem}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -955,8 +983,6 @@ section h2, section h3 { color:#ffffff !important; }
   <div class="hero-copy">
     <h1 class="name-title"><span class="name-main">Jencirai T</span><span class="name-sub">DATA SCIENCE &amp; BUSINESS ANALYTICS | FULL STACK DEVELOPER</span></h1>
     <p class="role">I'm Jencirai T — a Computer Science and Business Systems student passionate about web development and creating useful digital solutions.</p>
-    <a class="btn fill" href="#projects">Explore my work</a>
-    <a class="btn line" href="#contact">Get in touch</a>
   </div>
   <div class="hero-scene" aria-hidden="true">
     <div class="planet"></div><div class="planet-ring"></div>
