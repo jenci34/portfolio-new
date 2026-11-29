@@ -659,6 +659,56 @@ section .eyebrow.motion-text.motion-in{animation:eyebrowPulse 4.5s ease-in-out i
 }
 
 </style>
+
+<style id="site-wide-bright-3d">
+/* Brighter, consistent colour system and subtle 3D depth across every section */
+:root{
+ --page-ink:#20234a;--page-muted:#555d7d;--page-violet:#6558e8;
+ --page-cyan:#16a6bd;--page-pink:#e56ba8;--page-lilac:#f0edff;
+}
+html{scroll-behavior:smooth}
+body{color:var(--page-ink);background:linear-gradient(135deg,#f8f9ff 0%,#f2f7ff 48%,#fff5fa 100%)}
+header.top{background:rgba(255,255,255,.88);border:1px solid rgba(112,105,220,.16);box-shadow:0 10px 32px rgba(62,65,135,.10);backdrop-filter:blur(16px)}
+header.top nav a{color:#35365f}
+header.top nav a:hover{color:var(--page-violet)}
+section:not(#home){position:relative;isolation:isolate;border-radius:28px;margin:30px auto;padding:clamp(2rem,5vw,4rem);background:linear-gradient(145deg,rgba(255,255,255,.97),rgba(243,246,255,.94) 58%,rgba(255,244,250,.92));border:1px solid rgba(119,112,225,.16);box-shadow:0 18px 48px rgba(57,67,132,.10);transform-style:preserve-3d;transition:box-shadow .45s ease,border-color .45s ease}
+section:not(#home):hover{box-shadow:0 24px 58px rgba(74,75,160,.16);border-color:rgba(101,88,232,.30)}
+section:not(#home) h2,section:not(#home) h3{color:#282653;text-shadow:0 2px 0 rgba(255,255,255,.9)}
+section:not(#home) p,section:not(#home) li,section:not(#home) .rows span{color:var(--page-muted)}
+section:not(#home) h2{background:linear-gradient(100deg,#4c43c9,#168fae 52%,#d35d9b);-webkit-background-clip:text;background-clip:text;color:transparent}
+section:not(#home) .eyebrow{color:#6558d9}
+.card,.build-grid article,.cert-card,.skill-card,.proj article,.rows li{
+ background:linear-gradient(145deg,#fff 0%,#f5f6ff 62%,#fff5fb 100%);
+ border:1px solid rgba(110,103,218,.18);
+ box-shadow:0 12px 28px rgba(62,67,135,.10),inset 0 1px 0 rgba(255,255,255,.95);
+ transform-style:preserve-3d;transition:transform .4s cubic-bezier(.2,.75,.25,1),box-shadow .4s ease,border-color .4s ease;
+}
+.card:hover,.build-grid article:hover,.cert-card:hover,.skill-card:hover,.proj article:hover,.rows li:hover{
+ box-shadow:0 22px 42px rgba(75,74,165,.18),0 0 0 1px rgba(101,88,232,.12);
+ border-color:rgba(101,88,232,.38);
+}
+section:not(#home) a:not(.btn){color:#554bd0}
+.btn{box-shadow:0 9px 22px rgba(76,70,180,.2);transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+.btn:hover{transform:translateY(-5px) perspective(600px) rotateX(5deg);box-shadow:0 16px 30px rgba(76,70,180,.28);filter:saturate(1.16) brightness(1.04)}
+.section-art{filter:drop-shadow(0 14px 22px rgba(93,83,208,.22));transform-style:preserve-3d;animation:artHover3d 8s ease-in-out infinite}
+@keyframes artHover3d{0%,100%{transform:perspective(850px) rotateY(-4deg) rotateX(2deg) translateY(0)}50%{transform:perspective(850px) rotateY(4deg) rotateX(-2deg) translateY(-9px)}}
+.motion-text{transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.25,1),filter .75s ease;transition-delay:var(--motion-delay,0ms)}
+.motion-ready .motion-text:not(.motion-in){opacity:0;transform:translateY(18px) rotateX(-8deg);filter:blur(4px)}
+.motion-text.motion-in{opacity:1;transform:translateY(0) rotateX(0);filter:blur(0)}
+section:not(#home) h2:after{background:linear-gradient(90deg,#6b5ce7,#19a9bd,#e879ad)}
+footer{color:#53577b}
+#home.reference-hero{background:radial-gradient(ellipse at 50% 22%,rgba(130,119,255,.52),transparent 46%),linear-gradient(135deg,#29218f 0%,#4436b9 48%,#6c43b7 100%)}
+#home.reference-hero .hero-kicker{color:#f0edff}
+#home.reference-hero .role{color:#f0efff}
+@media(max-width:700px){
+ section:not(#home){border-radius:20px;margin:18px 10px;padding:2rem 1.15rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .section-art{animation:none!important}
+ .motion-text{transition:none!important}
+}
+</style>
+
 </head>
 <body>
 <div class="wrap">
