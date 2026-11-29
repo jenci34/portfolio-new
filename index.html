@@ -1615,19 +1615,27 @@ header.top nav{overflow:visible!important;overflow-y:hidden!important;scrollbar-
 header.top nav::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
 section:not(#home){position:relative;isolation:isolate}
 section:not(#home)::before{
- content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.34;
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.42;
  background-image:
  radial-gradient(2px 2px at 9% 17%,rgba(145,112,220,.72) 55%,transparent 70%),
  radial-gradient(1.5px 1.5px at 78% 22%,rgba(145,112,220,.68) 55%,transparent 70%),
  radial-gradient(1.5px 1.5px at 35% 82%,rgba(145,112,220,.62) 55%,transparent 70%),
  radial-gradient(1px 1px at 91% 73%,rgba(145,112,220,.68) 55%,transparent 70%),
+ radial-gradient(2px 2px at 18% 48%,rgba(160,130,235,.70) 55%,transparent 72%),
+ radial-gradient(1.5px 1.5px at 62% 66%,rgba(160,130,235,.66) 55%,transparent 72%),
+ radial-gradient(1px 1px at 48% 12%,rgba(145,112,220,.72) 55%,transparent 72%),
+ radial-gradient(2px 2px at 84% 88%,rgba(160,130,235,.58) 55%,transparent 72%),
+ radial-gradient(1px 1px at 6% 88%,rgba(145,112,220,.64) 55%,transparent 72%),
+ radial-gradient(1.5px 1.5px at 55% 38%,rgba(160,130,235,.62) 55%,transparent 72%),
+ radial-gradient(1px 1px at 27% 28%,rgba(145,112,220,.68) 55%,transparent 72%),
+ radial-gradient(2px 2px at 96% 42%,rgba(160,130,235,.56) 55%,transparent 72%),
  radial-gradient(ellipse at 15% 75%,rgba(164,139,235,.10),transparent 34%),
  radial-gradient(ellipse at 83% 12%,rgba(184,157,245,.10),transparent 30%);
 }
 section:not(#home)::after{
  content:"";position:absolute;right:24px;top:22px;width:42px;height:42px;
  border-radius:50%;background:radial-gradient(circle at 30% 26%,rgba(255,250,255,.98),rgba(207,187,246,.94) 28%,rgba(145,112,210,.94) 68%,rgba(91,63,160,.96) 100%);
- box-shadow:inset -7px -6px 12px rgba(67,42,125,.26),0 0 0 7px rgba(145,112,220,.07),0 0 20px rgba(145,112,220,.15);
+ box-shadow:inset -7px -6px 12px rgba(67,42,125,.26),0 0 0 7px rgba(145,112,220,.07),0 0 20px rgba(145,112,220,.15),0 0 34px rgba(145,112,220,.10),8px 8px 0 -18px rgba(220,205,255,.9);
  transform:rotate(-18deg);
  pointer-events:none;z-index:0;
 }
