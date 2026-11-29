@@ -1333,76 +1333,7 @@ a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] { display:none !
 </style>
 
 
-<style id="violet-space-3d-upgrade">
-/* Violet cosmic depth across every portfolio section */
-:root{--cy:#b9a6ff;--ink:#fff;--mute:#d2cafa}
-body{background:radial-gradient(ellipse at 12% 12%,rgba(115,74,255,.25),transparent 34%),radial-gradient(ellipse at 88% 42%,rgba(151,87,255,.19),transparent 32%),linear-gradient(145deg,#09051f,#171044 48%,#0c0829)}
-section{background:linear-gradient(145deg,rgba(37,24,104,.94),rgba(13,9,54,.96) 58%,rgba(43,26,120,.93))!important;box-shadow:inset 0 1px 0 rgba(210,198,255,.08),0 22px 60px rgba(4,2,25,.16)}
-section:nth-of-type(even){background:linear-gradient(145deg,rgba(49,29,126,.94),rgba(12,8,48,.97) 62%,rgba(31,21,94,.95))!important}
-section:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.48;background-image:radial-gradient(1.5px 1.5px at 8% 20%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 26% 72%,#cfc2ff 50%,transparent 75%),radial-gradient(2px 2px at 77% 18%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 91% 62%,#cfc2ff 50%,transparent 75%),radial-gradient(1.5px 1.5px at 53% 42%,#fff 50%,transparent 75%);background-size:100% 100%;animation:cosmicDrift 18s ease-in-out infinite alternate}
-section:after{content:"";position:absolute;z-index:0;pointer-events:none;width:clamp(170px,28vw,330px);height:clamp(170px,28vw,330px);right:-7%;top:8%;border:1px solid rgba(190,166,255,.18);border-radius:50%;box-shadow:0 0 0 18px rgba(155,121,255,.035),0 0 0 42px rgba(155,121,255,.025),inset 0 0 45px rgba(161,132,255,.08);animation:orbitSlow 24s linear infinite}
-section>.section-art{z-index:1;transform-style:preserve-3d;animation:spaceArtHover 7s ease-in-out infinite;box-shadow:0 24px 55px rgba(5,2,35,.48),0 0 36px rgba(146,105,255,.2),inset 0 0 55px rgba(187,162,255,.18)}
-.section-art:before{animation:artTwinkle 2.8s ease-in-out infinite alternate,cosmicDrift 15s linear infinite}
-.art-planet,.art-moon,.project-planet,.skill-cube,.cert-float,.project-island,.art-island{filter:drop-shadow(0 12px 18px rgba(5,2,35,.42))}
-.art-planet,.project-planet{box-shadow:inset -18px -12px 24px rgba(3,5,40,.8),0 0 42px rgba(154,124,255,.48),0 0 85px rgba(111,90,255,.18)}
-.art-ring,.art-orbit,.achievement-orbit{border-color:rgba(201,181,255,.68);box-shadow:0 0 18px rgba(170,144,255,.3)}
-.card,.stat,.cert-card,.rows li{box-shadow:0 16px 38px rgba(3,2,28,.38),inset 0 1px 0 rgba(255,255,255,.09)}
-.btn{transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
-.btn:hover{transform:translateY(-4px) scale(1.035);box-shadow:0 12px 28px rgba(161,124,255,.34);filter:brightness(1.12)}
-.btn.fill{background:linear-gradient(135deg,#d2c3ff,#8d68ff 55%,#6944d9);color:#170d45}
-.btn.line{border-color:#bba4ff;color:#e4d8ff}
-@keyframes cosmicDrift{from{background-position:0 0,0 0,0 0,0 0,0 0;transform:translate3d(0,0,0)}to{background-position:25px -18px,-18px 22px,14px 28px,-20px -12px,8px -20px;transform:translate3d(0,-5px,0)}}
-@keyframes orbitSlow{to{transform:rotate(360deg)}}
-@keyframes spaceArtHover{0%,100%{translate:0 0}50%{translate:0 -7px}}
-@media(max-width:600px){section:after{width:150px;height:150px;right:-45px;top:4%}.section-art{animation-duration:9s}}
-@media(prefers-reduced-motion:reduce){section:before,section:after,.section-art{animation:none!important}}
-</style>
-
-
 <!-- consistent-violet-space-design -->
-<style id="consistent-violet-space-design">
-/* Keep the existing home layout; make every content section feel like one violet space portfolio */
-:root{--ink:#fff!important;--mute:#e7e0ff!important;--cy:#c7b5ff!important}
-body{color:#fff!important;background:radial-gradient(ellipse at 12% 10%,rgba(116,83,255,.28),transparent 34%),radial-gradient(ellipse at 88% 48%,rgba(93,72,221,.2),transparent 34%),linear-gradient(145deg,#09051f,#171044 52%,#0c0829)!important}
-header.top{background:rgba(20,13,65,.82)!important;border:1px solid rgba(202,185,255,.22)!important;box-shadow:0 12px 35px rgba(3,1,25,.3)!important;backdrop-filter:blur(16px)}
-header.top nav a,header.top .logo{color:#fff!important}
-header.top nav a:hover{color:#d7c5ff!important}
-/* Home page structure stays as it is; only refine its space atmosphere */
-.reference-hero{background:radial-gradient(ellipse at 50% 35%,rgba(132,105,255,.34),transparent 48%),linear-gradient(180deg,#171052 0%,#211b78 52%,#28217c 100%)!important}
-/* All sections share the same violet family instead of alternating white and purple */
-section:not(#home){position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(145deg,rgba(39,26,111,.97),rgba(17,11,67,.98) 58%,rgba(43,27,124,.96))!important;border:1px solid rgba(196,178,255,.2)!important;box-shadow:0 22px 48px rgba(3,1,28,.3),inset 0 1px 0 rgba(255,255,255,.07)!important}
-section:not(#home):nth-of-type(even){background:linear-gradient(145deg,rgba(48,31,130,.97),rgba(18,12,72,.98) 62%,rgba(35,24,105,.97))!important}
-section:not(#home):before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.34;background-image:radial-gradient(1.5px 1.5px at 8% 20%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 26% 72%,#d8ccff 50%,transparent 75%),radial-gradient(2px 2px at 77% 18%,#fff 50%,transparent 75%),radial-gradient(1px 1px at 91% 62%,#cfc2ff 50%,transparent 75%);animation:spaceDustDrift 18s ease-in-out infinite alternate}
-section:not(#home):after{content:"";position:absolute;z-index:0;pointer-events:none;width:clamp(150px,22vw,260px);height:clamp(150px,22vw,260px);right:-6%;top:8%;border:1px solid rgba(190,166,255,.18);border-radius:50%;box-shadow:0 0 0 15px rgba(155,121,255,.035),0 0 0 36px rgba(155,121,255,.025),inset 0 0 40px rgba(161,132,255,.08);animation:spaceOrbit 28s linear infinite}
-section:not(#home)>*:not(.section-art){position:relative;z-index:2}
-/* Existing planets, cubes and stars become compact decorations, not large banners */
-section:not(#home)>.section-art{display:block!important;position:relative;height:92px!important;min-height:92px!important;width:100%;max-width:720px;margin:0 auto 1.25rem!important;border-radius:16px;overflow:hidden;opacity:.88;box-shadow:inset 0 0 34px rgba(131,125,255,.12),0 12px 28px rgba(4,4,32,.24)!important;animation:spaceArtFloat 8s ease-in-out infinite!important}
-section:not(#home)>.section-art:after{opacity:.62}
-section:not(#home) .section-art>*{transform:scale(.78)}
-/* Clear white text everywhere on violet surfaces */
-body :is(h1,h2,h3,h4,h5,h6,p,span,b,strong,small,li,label,dt,dd,th,td,.eyebrow,.role,.name-sub,.name-main,.build-intro,.what-build,footer){color:#fff}
-section:not(#home) :is(h2,h3,p,span,b,strong,small,li,.eyebrow){color:#fff!important}
-section:not(#home) .card,section:not(#home) .stat,section:not(#home) .cert-card,section:not(#home) .rows li{background:linear-gradient(145deg,rgba(75,57,160,.72),rgba(24,17,83,.96))!important;border-color:rgba(205,190,255,.2)!important;box-shadow:0 16px 34px rgba(3,2,28,.32),inset 0 1px 0 rgba(255,255,255,.08)!important}
-section:not(#home) .chips span{color:#f3edff!important;background:rgba(155,129,255,.18)!important;border-color:rgba(210,194,255,.25)!important}
-section:not(#home) .cert-meta p{color:#e3dcff!important}
-section:not(#home) a:not(.btn){color:#d9caff!important}
-.btn.fill{color:#170d45!important}
-.btn.line{color:#fff!important;border-color:#d5c5ff!important}
-/* The home intro blocks match the violet theme without changing their layout */
-.build-intro,.what-build{color:#fff!important;background:linear-gradient(145deg,rgba(36,24,105,.96),rgba(16,11,64,.98))!important}
-.build-intro :is(p,span),.what-build :is(p,span,b,h3){color:#fff!important}
-.what-build article{background:linear-gradient(145deg,rgba(77,58,163,.66),rgba(24,17,83,.96))!important;border:1px solid rgba(205,190,255,.2)!important;box-shadow:0 14px 30px rgba(3,2,28,.28)!important}
-footer{color:#fff!important;background:rgba(17,11,65,.88)!important}
-footer :is(p,span,a,small){color:#fff!important}
-/* Remove only the Contact nav arrow/decorative pseudo icon; keep the Contact link itself */
-header.top nav a[href="#contact"]::after,header.top nav a[href="#contact"] svg{display:none!important;content:none!important}
-@keyframes spaceDustDrift{from{background-position:0 0,0 0,0 0,0 0}to{background-position:24px -16px,-16px 20px,12px 24px,-18px -10px}}
-@keyframes spaceOrbit{to{transform:rotate(360deg)}}
-@keyframes spaceArtFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@media(max-width:600px){section:not(#home)>.section-art{height:76px!important;min-height:76px!important}}
-@media(prefers-reduced-motion:reduce){section:not(#home):before,section:not(#home):after,section:not(#home)>.section-art{animation:none!important}}
-</style>
-
 </head>
 <body>
 <div class="wrap">
@@ -1676,6 +1607,30 @@ button[aria-label*="back to top" i],button[aria-label*="scroll to top" i],
 a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] {display:none!important}
 </style>
 
+
+
+<style id="restore-white-theme-space-decor">
+/* Restore the original clean light portfolio. Space visuals are decoration only. */
+:root{color-scheme:light!important;--ink:#172033!important;--mute:#344256!important}
+body{color:#172033!important;background:linear-gradient(135deg,#e8eef7 0%,#f5f7fb 48%,#e5edf6 100%)!important}
+header.top{background:rgba(255,255,255,.92)!important;border:1px solid #d3deea!important;box-shadow:0 10px 28px rgba(26,42,66,.08)!important}
+header.top nav a,header.top .logo{color:#172033!important}
+section,section:nth-of-type(even){background:linear-gradient(145deg,#f8fafc 0%,#e8eef6 100%)!important;color:#172033!important}
+section :is(h2,h3,p,li,b,span,label){color:#172033!important;-webkit-text-fill-color:#172033!important;text-shadow:none!important}
+section .eyebrow{color:#155e75!important;-webkit-text-fill-color:#155e75!important}
+.build-intro,.what-build{background:transparent!important;color:#172033!important}
+.build-intro :is(p,span),.what-build :is(p,span,b,h3){color:#172033!important;-webkit-text-fill-color:#172033!important}
+footer{background:transparent!important;color:#334155!important}
+footer :is(p,span,a,small){color:#334155!important}
+/* Tiny star points and orbit outlines on each section; no coloured panels or banners. */
+section:not(#home){position:relative;isolation:isolate;overflow:hidden}
+section:not(#home)::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.42;background-image:radial-gradient(2px 2px at 9% 17%,#8da9c4 55%,transparent 70%),radial-gradient(1.5px 1.5px at 78% 22%,#91a9c7 55%,transparent 70%),radial-gradient(1.5px 1.5px at 35% 82%,#9bb3ca 55%,transparent 70%),radial-gradient(1px 1px at 91% 73%,#9bb3ca 55%,transparent 70%)}
+section:not(#home)::after{content:"";position:absolute;right:-46px;top:20px;width:112px;height:112px;border:1px solid rgba(91,132,171,.18);border-radius:50%;box-shadow:0 0 0 10px rgba(91,132,171,.035),0 0 0 22px rgba(91,132,171,.025);pointer-events:none;z-index:0}
+section:not(#home)>*:not(.section-art){position:relative;z-index:1}
+section:not(#home)>.section-art{display:none!important}
+header.top nav a[href="#contact"]::after,header.top nav a[href="#contact"] svg{display:none!important;content:none!important}
+@media(prefers-reduced-motion:reduce){section:not(#home)::before,section:not(#home)::after{animation:none!important}}
+</style>
 
 </body>
 </html>
