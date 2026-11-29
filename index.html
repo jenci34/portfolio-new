@@ -1120,6 +1120,75 @@ header.top .logo, header.top nav a {color:#111827 !important;}
   #skills .skgrid,#projects .proj {grid-template-columns:1fr;}
 }
 </style>
+<style id="all-pages-light-theme">
+/* Consistent light backgrounds and dark, readable text across every section */
+:root {
+  color-scheme:light !important;
+  --ink:#172033 !important;
+  --mute:#344256 !important;
+}
+body {
+  background:linear-gradient(135deg,#e8eef7 0%,#f5f7fb 48%,#e5edf6 100%) !important;
+  color:#172033 !important;
+}
+.wrap {background:transparent !important;}
+section,
+section:nth-of-type(even) {
+  background:linear-gradient(145deg,#f8fafc 0%,#e8eef6 100%) !important;
+  color:#172033 !important;
+  border:1px solid #d3deea !important;
+  border-radius:22px !important;
+  margin:1.5rem 0 !important;
+  box-shadow:0 16px 42px rgba(26,42,66,.07) !important;
+}
+section .section-art {display:none !important;}
+section :is(h2,h3,p,li,b,span,label) {
+  color:#172033 !important;
+  -webkit-text-fill-color:#172033 !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+section .eyebrow {color:#155e75 !important;-webkit-text-fill-color:#155e75 !important;}
+section h2:after {background:linear-gradient(90deg,#0e7490,#7c9ac7) !important;box-shadow:none !important;}
+section .card,
+section .stat,
+section .cert-card,
+section .rows li {
+  background:linear-gradient(145deg,#ffffff 0%,#edf3f9 100%) !important;
+  color:#172033 !important;
+  border:1px solid #cbd7e5 !important;
+  box-shadow:0 10px 26px rgba(25,45,72,.08) !important;
+}
+section .card h3,section .two h3 {color:#164e63 !important;-webkit-text-fill-color:#164e63 !important;}
+section .card p,section .rows li span,section .contact>p {color:#334155 !important;-webkit-text-fill-color:#334155 !important;}
+section .rows li {border-left:4px solid #0e7490 !important;}
+section .stat b {color:#0e7490 !important;-webkit-text-fill-color:#0e7490 !important;}
+section .chips span {
+  color:#17324b !important;-webkit-text-fill-color:#17324b !important;
+  background:#e1edf6 !important;border:1px solid #b9ccdc !important;
+}
+section .cert-thumb {background:#fff !important;}
+section .cert-meta h3 {color:#172033 !important;-webkit-text-fill-color:#172033 !important;}
+section .cert-meta p {color:#475569 !important;-webkit-text-fill-color:#475569 !important;}
+section .cert-open {color:#075985 !important;-webkit-text-fill-color:#075985 !important;font-weight:700 !important;}
+section .btn.fill {background:#0e7490 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+section .btn.line {border-color:#0e7490 !important;color:#075985 !important;-webkit-text-fill-color:#075985 !important;}
+#experience {background:linear-gradient(145deg,#f8fafc 0%,#e3edf5 100%) !important;}
+#experience .two {gap:clamp(1.5rem,4vw,3rem);}
+#experience .two>div {background:#fdfefe;border:1px solid #cbd7e5;border-radius:16px;padding:1.5rem;box-shadow:0 10px 26px rgba(25,45,72,.07);}
+#experience .two h3 {font-size:clamp(1.15rem,2vw,1.4rem);margin-bottom:1rem;}
+#experience .rows li {margin:.8rem 0;padding:1rem 1.1rem !important;}
+#experience .rows li b {display:block;color:#123b56 !important;font-size:.98rem;margin-bottom:.25rem;}
+#experience .rows li span {display:block;color:#334155 !important;line-height:1.7;}
+#about {background:linear-gradient(145deg,#f8fafc 0%,#e7eef6 100%) !important;}
+#home.reference-hero {background:linear-gradient(125deg,#dce7f3 0%,#cbd9e9 52%,#e3edf5 100%) !important;}
+.build-intro,.what-build {background:transparent !important;}
+footer {color:#334155 !important;border-color:#cbd5e1 !important;}
+@media(max-width:700px) {
+  section {border-radius:16px !important;margin:1rem 0 !important;padding:2.5rem 1rem !important;}
+  #experience .two>div {padding:1rem;}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
