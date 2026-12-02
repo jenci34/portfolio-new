@@ -1382,7 +1382,7 @@ a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] { display:none !
 <div><b>College</b>Ramco Institute of Technology, Rajapalayam</div><div><b>CGPA</b>8.33 / 10</div>
 <div><b>Email</b>tjenci70@gmail.com</div><div><b>Phone</b>7418405996</div>
 </div>
-<p style="margin:1.4rem 0 0"><a class="btn fill" href="./jenci.pdf" download="Jencirai_T_CV.pdf">Download CV</a></p>
+<p style="margin:1.4rem 0 0"><a class="btn fill" href="./Jencirai_T_CV%20(3).pdf" download="Jencirai_T_CV.pdf">Download CV</a></p>
 </div>
 </div>
 <div class="stats">
@@ -1414,9 +1414,11 @@ a[aria-label*="back to top" i],a[aria-label*="scroll to top" i] { display:none !
 <h2>Learning, Growing and Achieving</h2>
 <p style="text-align:center;color:var(--mute);font-size:.88rem;margin:-2rem auto 2rem;max-width:650px">A collection of certificates and learning milestones. Select any certificate to view it in full size.</p>
 <div class="cert-grid">
-<article class="cert-card">
-  <img class="cert-thumb" src="celonis-process-intelligence-automation.webp" alt="Celonis Academy Process Intelligence Rising Star – Automation certificate" loading="lazy" tabindex="0">
-  <div class="cert-meta"><h3>Celonis Academy – Process Intelligence Rising Star: Automation</h3><p>Intermediate · Issued 02 Dec 2026</p><a class="cert-open" href="celonis-process-intelligence-automation.webp" target="_blank" rel="noopener">View certificate ↗</a></div>
+<article class="cert-card celonis-certificate-card">
+  <div class="celonis-pdf-preview">
+    <iframe src="CertificatewithDescription20261202-20-4dtjiz.pdf#toolbar=0&navpanes=0&view=FitH" title="Celonis Academy Process Intelligence Rising Star – Automation certificate"></iframe>
+  </div>
+  <div class="cert-meta"><h3>Celonis Academy – Process Intelligence Rising Star: Automation</h3><p>Intermediate · Issued 02 Dec 2026</p><a class="cert-open" href="CertificatewithDescription20261202-20-4dtjiz.pdf" target="_blank" rel="noopener">View full certificate ↗</a></div>
 </article>
 <article class="cert-card"><img class="cert-thumb" src="iste-student-membership.png" alt="ISTE Student Membership certificate" loading="lazy" tabindex="0"><div class="cert-meta"><h3>ISTE Student Membership</h3><p>Indian Society for Technical Education · 2026–2029</p><a class="cert-open" href="iste-student-membership.png" target="_blank" rel="noopener">View certificate ↗</a></div></article>
 <article class="cert-card"><img class="cert-thumb" src="pals-large-language-models.png" alt="Systems for Large Language Models certificate" loading="lazy" tabindex="0"><div class="cert-meta"><h3>Systems for Large Language Models</h3><p>PALS · Industry-assisted online lecture series · February 2026</p><a class="cert-open" href="pals-large-language-models.png" target="_blank" rel="noopener">View certificate ↗</a></div></article>
@@ -1680,6 +1682,11 @@ header.top nav a[href="#contact"]::after,header.top nav a[href="#contact"] svg{d
 @media(prefers-reduced-motion:no-preference){.space-decor-layer .sd-planet{animation:sdFloat 9s ease-in-out infinite}.space-decor-layer .sd-satellite{animation:sdPulse 4s ease-in-out infinite alternate}}
 @keyframes sdFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
 @keyframes sdPulse{from{scale:.85;opacity:.65}to{scale:1.18;opacity:1}}
+
+.celonis-certificate-card{grid-column:1/-1}
+.celonis-pdf-preview{width:100%;height:380px;background:#fff;border:1px solid #dbe3ef;border-radius:14px;overflow:hidden}
+.celonis-pdf-preview iframe{width:100%;height:100%;border:0;background:#fff}
+@media(max-width:700px){.celonis-pdf-preview{height:300px}}
 </style>
 <script id="rich-space-decor-script">
 (function(){
